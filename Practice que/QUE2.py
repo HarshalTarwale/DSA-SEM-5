@@ -1,7 +1,15 @@
-s = ""
-s1=s.replace("difficult","easy")
-print(s1)
+# Write your solution here
 
-s="hahahahha"
-s1=s.replace("h","a")
-print(s1)
+def solve():
+    a = int(input())
+    b = int(input())
+    c = int(input())
+
+    if a > b and a > c :
+        print(a)
+    elif b > a and b > c :
+        print(b)
+    elif c > a and c > b :
+        print(c)
+    
+solve()
